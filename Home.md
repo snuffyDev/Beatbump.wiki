@@ -1,0 +1,1 @@
+Visit the docs [here!](https://snuffydev.github.io/docs-beatbump/#/) Still a work in progress but it will become a good source of information.
