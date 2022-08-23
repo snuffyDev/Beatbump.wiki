@@ -1,3 +1,6 @@
+> Please note, this fix is outdated and will only work on iOS 15-15.2. iOS Versions 15.3-15.5 do not allow for background autoplay.
+> At the time of editing, the latest version (15.6) supports background autoplay without the need for any work-arounds.
+
 # The Issue
 
 With the recent iOS 15 update autoplay doesn't work, only when Safari is open (eg. if you switch to a different app, Safari will refuse to play the next song).
