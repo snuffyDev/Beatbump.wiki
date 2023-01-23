@@ -30,6 +30,8 @@ When `npm ci` is finished installing the dependencies, you're ready to configure
 
 > Note: from this point onward it is assumed that you are still in the `/app` directory!
 
+## Deploying
+
 ### Cloudflare Workers
 
 > TODO
